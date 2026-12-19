@@ -24,10 +24,10 @@ window.addEventListener('scroll', () => {
   });
 }, { passive: true });
 
-  /* ── HERO BACKGROUND VIDEO ── */
-  const heroVideo = document.querySelector('.hero-background-video');
-  if (heroVideo) {
-    heroVideo.play().catch(() => {
-      heroVideo.pause();
+  /* ── SITE BACKGROUND VIDEO ── */
+  const backgroundVideo = document.querySelector('.site-background-video');
+  if (backgroundVideo) {
+    backgroundVideo.play().catch(() => {
+      backgroundVideo.pause();
     });
   }
