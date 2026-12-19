@@ -23,3 +23,11 @@ window.addEventListener('scroll', () => {
     a.style.background = active ? 'var(--bg-subtle)' : '';
   });
 }, { passive: true });
+
+  /* ── HERO BACKGROUND VIDEO ── */
+  const heroVideo = document.querySelector('.hero-background-video');
+  if (heroVideo) {
+    heroVideo.play().catch(() => {
+      heroVideo.pause();
+    });
+  }
