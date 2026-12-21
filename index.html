@@ -3,8 +3,8 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Riwas Thapa — Full Stack Developer</title>
-  <meta name="description" content="AI Developer building LLM-powered applications, RAG pipelines, and ML systems. Based in Bangalore." />
+  <title>Riwas Thapa — AI &amp; Software Developer</title>
+  <meta name="description" content="AI and software developer building LLM applications, machine learning systems, and full-stack software. Based in Bengaluru, India." />
   <link rel="icon" type="image/svg+xml" href="avatar.svg" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
@@ -59,15 +59,15 @@
     <div>
       <div class="hero-available">
         <div class="dot"></div>
-        Open to contributions
+        Open to opportunities
       </div>
       <h1 class="hero-title">
         I build things<br/>
         <span class="muted">with AI.</span>
       </h1>
       <p class="hero-desc">
-        AI Developer focused on LLM-powered applications, RAG systems, and production ML. 
-        I turn complex AI research into tools that work reliably in the real world.
+        AI and software developer focused on LLM applications, RAG systems, machine learning, and full-stack software.
+        I build practical solutions with Python, Java, and modern application frameworks.
       </p>
       <div class="hero-actions">
         <a href="#projects" class="btn btn-dark">View projects ↓</a>
@@ -84,7 +84,7 @@
         </div>
         <div>
           <div class="hero-stat-val">2026</div>
-          <div class="hero-stat-desc">MCA grad</div>
+          <div class="hero-stat-desc">MCA · 2026</div>
         </div>
       </div>
     </div>
@@ -99,21 +99,91 @@
   <div class="container">
     <div class="label fade">Selected projects</div>
     <h2 class="section-heading fade">Work that ships.</h2>
-    <p class="section-sub fade">Real-world AI systems built end to end — from data collection through deployment.</p>
+    <p class="section-sub fade">Selected AI and software projects, from data collection through full-stack implementation.</p>
 
     <div class="projects-grid">
 
       <!-- Project 1 -->
-      <div class="project-card fade">
+      <div class="project-card fade fade-d1">
         <div class="project-card-inner">
           <div>
             <div class="project-index">
-              01 &nbsp;·&nbsp; Computer Vision
+              01 &nbsp;·&nbsp; LLM + RAG
+              <span class="project-badge">GenAI</span>
+            </div>
+            <h3 class="project-title">Tax AI Assistant</h3>
+            <p class="project-desc">
+              LLM-powered RAG application that answers Indian tax questions using semantic search over PDF documents and Gemini generation.
+              Its ingestion pipeline extracts and chunks PDFs, creates Sentence Transformer embeddings, and stores them in ChromaDB.
+              LangGraph orchestrates ingestion and queries, with answers grounded in official tax documents.
+            </p>
+            <div class="project-stack">
+              <span class="stack-tag">Python</span>
+              <span class="stack-tag">Gemini API</span>
+              <span class="stack-tag">ChromaDB</span>
+              <span class="stack-tag">LangGraph</span>
+              <span class="stack-tag">Sentence Transformers</span>
+              <span class="stack-tag">PyPDF</span>
+            </div>
+            <div class="project-links">
+              <a href="https://github.com/Riwasthapa" class="project-link" target="_blank">↗ GitHub</a>
+            </div>
+          </div>
+          <div class="project-metrics">
+            <div>
+              <div class="metric-val" style="font-size:1rem;">RAG</div>
+              <div class="metric-label">retrieval-augmented</div>
+            </div>
+            <div>
+              <div class="metric-val" style="font-size:1rem;">Agentic</div>
+              <div class="metric-label">LangGraph workflow</div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Project 2 -->
+      <div class="project-card fade fade-d2">
+        <div class="project-card-inner">
+          <div>
+            <div class="project-index">02 &nbsp;·&nbsp; Full-Stack Development</div>
+            <h3 class="project-title">AquaEstate — Smart Water Management</h3>
+            <p class="project-desc">
+              Multi-tier water management platform with a React Native client, FastAPI REST backend, and PostgreSQL database.
+              Implemented JWT authentication and role-based access for Super Admin, Facility Admin, and Resident users, plus multi-format data export.
+              Documented the system with architecture and ER diagrams.
+            </p>
+            <div class="project-stack">
+              <span class="stack-tag">Python</span>
+              <span class="stack-tag">FastAPI</span>
+              <span class="stack-tag">PostgreSQL</span>
+              <span class="stack-tag">React Native</span>
+              <span class="stack-tag">JWT</span>
+            </div>
+            <div class="project-links">
+              <a href="https://github.com/Riwasthapa" class="project-link" target="_blank">↗ GitHub</a>
+            </div>
+          </div>
+          <div class="project-metrics">
+            <div>
+              <div class="metric-val">3</div>
+              <div class="metric-label">user roles</div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Featured project -->
+      <div class="project-card fade" data-main-project>
+        <div class="project-card-inner">
+          <div>
+            <div class="project-index">
+              03 &nbsp;·&nbsp; Computer Vision
               <span class="project-badge">Deployed</span>
             </div>
             <h3 class="project-title">Arecanut Ripeness Classification</h3>
             <p class="project-desc">
-              End-to-end AI pipeline for automated agricultural grading. YOLOv8 handles detection and localization; MobileNetV2 classifies ripeness stage. Dataset collected across multiple real-world plantations — 
+              End-to-end AI pipeline for automated agricultural grading. YOLOv8 handles detection and localization; MobileNetV2 classifies ripeness stage. Dataset collected across multiple real-world plantations —
               full preprocessing, augmentation, and mobile-optimized export for offline field use without internet connectivity.
             </p>
             <div class="project-stack">
@@ -144,61 +214,21 @@
         </div>
       </div>
 
-      <!-- Project 2 -->
-      <div class="project-card fade fade-d1">
+      <!-- Project 4 -->
+      <div class="project-card fade">
         <div class="project-card-inner">
           <div>
-            <div class="project-index">
-              02 &nbsp;·&nbsp; LLM + RAG
-              <span class="project-badge">GenAI</span>
-            </div>
-            <h3 class="project-title">Tax AI Assistant</h3>
-            <p class="project-desc">
-              RAG application that answers Indian tax questions using semantic search over official PDF documents + Gemini-powered generation.
-              Ingestion pipeline: PDF extraction → text chunking → Sentence Transformer embeddings → ChromaDB vector store.
-              Prompt-engineered to cite sources and minimize hallucinations. Agentic orchestration via LangGraph for extensible multi-document workflows.
-            </p>
-            <div class="project-stack">
-              <span class="stack-tag">Python</span>
-              <span class="stack-tag">Gemini API</span>
-              <span class="stack-tag">ChromaDB</span>
-              <span class="stack-tag">LangGraph</span>
-              <span class="stack-tag">Sentence Transformers</span>
-              <span class="stack-tag">PyPDF</span>
-            </div>
-            <div class="project-links">
-              <a href="https://github.com/Riwasthapa" class="project-link" target="_blank">↗ GitHub</a>
-            </div>
-          </div>
-          <div class="project-metrics">
-            <div>
-              <div class="metric-val" style="font-size:1rem;">RAG</div>
-              <div class="metric-label">retrieval-augmented</div>
-            </div>
-            <div>
-              <div class="metric-val" style="font-size:1rem;">Agentic</div>
-              <div class="metric-label">LangGraph workflow</div>
-            </div>
-          </div>
-        </div>
-      </div>
-
-      <!-- Project 3 -->
-      <div class="project-card fade fade-d2">
-        <div class="project-card-inner">
-          <div>
-            <div class="project-index">03 &nbsp;·&nbsp; Machine Learning</div>
+            <div class="project-index">04 &nbsp;·&nbsp; Machine Learning</div>
             <h3 class="project-title">House Price Prediction</h3>
             <p class="project-desc">
-              Supervised regression pipeline with comprehensive EDA, feature engineering, and multi-model benchmarking using Scikit-learn.
-              Applied cross-validation, hyperparameter tuning, and built statistical visualization reports to communicate findings clearly to non-technical stakeholders.
+              Regression project covering data cleaning, exploratory data analysis, and feature engineering.
+              Trained and evaluated multiple Scikit-learn models, then communicated model performance through statistical analysis and visualizations.
             </p>
             <div class="project-stack">
               <span class="stack-tag">Python</span>
               <span class="stack-tag">Scikit-learn</span>
               <span class="stack-tag">Pandas</span>
-              <span class="stack-tag">Matplotlib</span>
-              <span class="stack-tag">Seaborn</span>
+              <span class="stack-tag">EDA</span>
             </div>
             <div class="project-links">
               <a href="https://github.com/Riwasthapa" class="project-link" target="_blank">↗ GitHub</a>
@@ -207,7 +237,46 @@
           <div class="project-metrics">
             <div>
               <div class="metric-val" style="font-size:1rem;">EDA</div>
-              <div class="metric-label">full data pipeline</div>
+              <div class="metric-label">data analysis</div>
+            </div>
+            <div>
+              <div class="metric-val" style="font-size:1rem;">ML</div>
+              <div class="metric-label">model evaluation</div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Project 5 -->
+      <div class="project-card fade fade-d1">
+        <div class="project-card-inner">
+          <div>
+            <div class="project-index">05 &nbsp;·&nbsp; Full-Stack Development</div>
+            <h3 class="project-title">Personal Cloud</h3>
+            <p class="project-desc">
+              Self-hosted client-server cloud storage application with authentication, bulk uploads and downloads, and secure file management.
+              Deployed on Android using Termux and Cloudflare Tunnel so mobile devices can remotely access and share files.
+            </p>
+            <div class="project-stack">
+              <span class="stack-tag">Python</span>
+              <span class="stack-tag">Django</span>
+              <span class="stack-tag">SQLite</span>
+              <span class="stack-tag">HTML</span>
+              <span class="stack-tag">CSS</span>
+              <span class="stack-tag">Termux</span>
+            </div>
+            <div class="project-links">
+              <a href="https://github.com/Riwasthapa" class="project-link" target="_blank">↗ GitHub</a>
+            </div>
+          </div>
+          <div class="project-metrics">
+            <div>
+              <div class="metric-val" style="font-size:1rem;">Self-hosted</div>
+              <div class="metric-label">personal cloud storage</div>
+            </div>
+            <div>
+              <div class="metric-val" style="font-size:1rem;">Remote</div>
+              <div class="metric-label">mobile access</div>
             </div>
           </div>
         </div>
@@ -236,7 +305,7 @@
   <div class="container">
     <div class="label fade">Skills</div>
     <h2 class="section-heading fade">The tools I work with.</h2>
-    <p class="section-sub fade">Focused on the AI/ML stack, with strong Python fundamentals and data engineering capabilities.</p>
+    <p class="section-sub fade">Working across AI/ML, Java and Python application development, databases, and data analysis.</p>
     <div class="skills-grid fade">
       <div class="skill-group">
         <div class="skill-group-title">AI / LLMs / RAG</div>
@@ -257,22 +326,25 @@
           <span class="skill-item primary">YOLOv8</span>
           <span class="skill-item primary">TensorFlow</span>
           <span class="skill-item">MobileNetV2</span>
-          <span class="skill-item">PyTorch</span>
           <span class="skill-item">Scikit-learn</span>
           <span class="skill-item">OpenCV</span>
+          <span class="skill-item">Pandas &amp; NumPy</span>
         </div>
       </div>
       <div class="skill-group">
-        <div class="skill-group-title">Data & Programming</div>
+        <div class="skill-group-title">Software &amp; Programming</div>
         <div class="skill-items">
           <span class="skill-item primary">Python</span>
+          <span class="skill-item primary">Java</span>
           <span class="skill-item">SQL</span>
-          <span class="skill-item">Pandas</span>
-          <span class="skill-item">NumPy</span>
-          <span class="skill-item">Matplotlib</span>
-          <span class="skill-item">Seaborn</span>
+          <span class="skill-item">Spring Boot</span>
+          <span class="skill-item">Django</span>
+          <span class="skill-item">FastAPI</span>
+          <span class="skill-item">React Native</span>
+          <span class="skill-item">PostgreSQL · MySQL · SQLite</span>
+          <span class="skill-item">Git &amp; GitHub</span>
+          <span class="skill-item">Data Structures &amp; Algorithms</span>
           <span class="skill-item">R</span>
-          <span class="skill-item">C++ (basic)</span>
         </div>
       </div>
     </div>
@@ -285,38 +357,38 @@
     <div class="label fade">About</div>
     <div class="about-grid">
       <div class="about-body fade">
-        <h2 class="section-heading" style="margin-bottom:1.4rem;">Science background.<br/>AI focus.</h2>
-        <p>I'm <strong>Riwas Thapa</strong> — a final-year MCA student at Reva University, Bangalore, currently interning as a Mobile App Developer at <a href="#">Dalm Solutions</a>.</p>
-        <p>My background is unusual: I started with a <strong>B.Sc. in Chemistry</strong> before moving into CS. That foundation shapes how I think about data and models — methodically, skeptically, always asking what a system is actually measuring and why.</p>
-        <p>I'm building toward <strong>AI/ML Engineering roles</strong> — specifically LLM applications, RAG systems, and production ML. I care about systems that work reliably, not just in demos.</p>
+        <h2 class="section-heading" style="margin-bottom:1.4rem;">Science background.<br/>Software + AI.</h2>
+        <p>I'm <strong>Riwas Thapa</strong> — I studied for an MCA at REVA University, Bengaluru (2024–2026), and have hands-on experience in software development and AI/ML projects.</p>
+        <p>My background is unusual: I started with a <strong>B.Sc. in Chemistry</strong> before moving into computer science. That foundation shapes how I approach data and models: methodically, skeptically, and with attention to what a system is actually measuring.</p>
+        <p>I've worked on authentication and mobile application development, alongside LLM-powered applications, RAG pipelines, and computer vision. I'm looking for opportunities across <strong>AI/ML and software development</strong>.</p>
       </div>
       <div class="about-cards fade fade-d1">
         <div class="about-card">
           <div class="about-card-icon">🎓</div>
           <div>
-            <div class="about-card-main">MCA — Reva University</div>
-            <div class="about-card-sub">CGPA 7.15 · Graduating 2026</div>
+            <div class="about-card-main">MCA — REVA University</div>
+            <div class="about-card-sub">2024–2026 · Bengaluru</div>
           </div>
         </div>
         <div class="about-card">
           <div class="about-card-icon">💼</div>
           <div>
-            <div class="about-card-main">Mobile App Developer Intern</div>
-            <div class="about-card-sub">Dalm Solutions Pvt. Ltd.</div>
+            <div class="about-card-main">Software Development Internships</div>
+            <div class="about-card-sub">eMudhra · Dalm Solutions</div>
           </div>
         </div>
         <div class="about-card">
           <div class="about-card-icon">📍</div>
           <div>
-            <div class="about-card-main">Bangalore, India</div>
-            <div class="about-card-sub">Open to hybrid & remote</div>
+            <div class="about-card-main">Bengaluru, India</div>
+            <div class="about-card-sub">Open to hybrid &amp; remote</div>
           </div>
         </div>
         <div class="about-card">
           <div class="about-card-icon">🎯</div>
           <div>
-            <div class="about-card-main">Target: AI/ML · LLM Engineering</div>
-            <div class="about-card-sub">Fresher level · actively looking</div>
+            <div class="about-card-main">AI/ML · Software Development</div>
+            <div class="about-card-sub">LLM applications · Java · Python</div>
           </div>
         </div>
         <div class="about-card">
@@ -338,22 +410,34 @@
     <h2 class="section-heading fade">Background.</h2>
     <div class="timeline fade">
       <div class="timeline-item">
-        <div class="tl-date">2024 — present</div>
+        <div class="tl-date">3 months</div>
         <div>
-          <div class="tl-role">Mobile App Developer Intern</div>
-          <div class="tl-org">Dalm Solutions Pvt. Ltd. · Bangalore</div>
-          <div class="tl-desc">Developing mobile application features in a production environment, collaborating with engineering teams, and applying software engineering practices to shipping code.</div>
+          <div class="tl-role">Trainee — Software Developer</div>
+          <div class="tl-org">eMudhra</div>
+          <div class="tl-desc">Debugged a SAML login flow, implemented OIDC authentication and logout in a multi-tier application, and built role-based notifications.</div>
           <div class="tl-chips">
-            <span class="tl-chip">Internship</span>
-            <span class="tl-chip">Mobile Dev</span>
+            <span class="tl-chip">SAML / OIDC</span>
+            <span class="tl-chip">Authentication</span>
+          </div>
+        </div>
+      </div>
+      <div class="timeline-item">
+        <div class="tl-date">4 months</div>
+        <div>
+          <div class="tl-role">Intern — Mobile App Developer</div>
+          <div class="tl-org">Dalm Solutions · Remote</div>
+          <div class="tl-desc">Worked with the CTO and development team on mobile app development, feature testing, sprint planning, and code reviews.</div>
+          <div class="tl-chips">
+            <span class="tl-chip">Mobile Development</span>
+            <span class="tl-chip">Agile</span>
           </div>
         </div>
       </div>
       <div class="timeline-item">
         <div class="tl-date">2024 — 2026</div>
         <div>
-          <div class="tl-role">Master of Computer Application</div>
-          <div class="tl-org">Reva University, Bangalore · CGPA 7.15</div>
+          <div class="tl-role">Master of Computer Applications</div>
+          <div class="tl-org">REVA University, Bengaluru</div>
           <div class="tl-desc">Advanced coursework in Machine Learning, Data Analytics, Database Management, and Software Engineering. Built AI/ML projects as practical applications alongside coursework.</div>
           <div class="tl-chips">
             <span class="tl-chip">ML</span><span class="tl-chip">Data Analytics</span><span class="tl-chip">Algorithms</span>
@@ -363,15 +447,8 @@
       <div class="timeline-item">
         <div class="tl-date">Certifications</div>
         <div>
-          <div class="tl-role">EDA with Pandas & Python 3.x</div>
-          <div class="tl-org">Data cleaning, transformation, statistical pattern analysis, visualization</div>
-        </div>
-      </div>
-      <div class="timeline-item">
-        <div class="tl-date"></div>
-        <div>
-          <div class="tl-role">Data Analytics with R</div>
-          <div class="tl-org">Statistical analysis and visualization using R and tidyverse</div>
+          <div class="tl-role">EDA with Pandas & Python 3.x · Data Analytics with R</div>
+          <div class="tl-org">Data cleaning, statistical analysis, and visualization using Python, R, and tidyverse</div>
         </div>
       </div>
       <div class="timeline-item">
@@ -395,7 +472,7 @@
     <div class="contact-inner">
       <div class="label fade">Contact</div>
       <h2 class="section-heading fade">Let's work together.</h2>
-      <p class="section-sub fade" style="margin-bottom:0;">I'm actively looking for AI Developer, LLM Engineer, and Applied ML roles — fresher level, Bangalore or remote.</p>
+      <p class="section-sub fade" style="margin-bottom:0;">I'm looking for AI/ML, LLM application, and software development opportunities in Bengaluru or remote.</p>
       <div class="contact-links fade">
         <a href="https://mail.google.com/mail/?view=cm&amp;fs=1&amp;to=riwasgthapa@gmail.com" class="contact-link" target="_blank" rel="noopener noreferrer">
           <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m22 7-10 6L2 7"/></svg>
@@ -413,9 +490,13 @@
           <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.92v3a2 2 0 01-2.18 2 19.79 19.79 0 01-8.63-3.07A19.5 19.5 0 013.07 9.81a19.79 19.79 0 01-3.07-8.67A2 2 0 012 .92h3a2 2 0 012 1.72 12.84 12.84 0 00.7 2.81 2 2 0 01-.45 2.11L6.09 8.91a16 16 0 006 6l1.27-1.27a2 2 0 012.11-.45 12.84 12.84 0 002.81.7A2 2 0 0122 16.92z"/></svg>
           +91 7063669261
         </a>
-        <a href="https://drive.google.com/file/d/1BSP3948-34lm_0rEvFNJxuhF06qiG9dF/view?usp=drive_link" class="contact-link" target="_blank">
+        <a href="resume/Riwas_Thapa_AI_ML_Resume.pdf" class="contact-link" target="_blank" rel="noopener noreferrer">
           <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor"><path d="M19.3 8.936l-7.81-4.518c-.896-.518-2.67-.518-3.566 0l-7.81 4.518C0 9.407 0 10.498 0 11.588v4.824c0 1.089 0 2.18.114 2.65.168.6.708 1.416 1.417 1.809l7.81 4.519c.895.518 2.67.518 3.565 0l7.81-4.519c.709-.393 1.25-1.209 1.418-1.809.113-.47.113-1.56.113-2.65v-4.824c0-1.09 0-2.18-.114-2.65-.167-.6-.708-1.416-1.416-1.809zm-9.3 10.564l-3.75-2.162v-4.324l3.75 2.163zm1.5-7.486l-3.75-2.163 3.75-2.162 3.75 2.162zm4.5 7.486v-4.324l3.75-2.162v4.324z"/></svg>
-          Resume
+          AI/ML Resume
+        </a>
+        <a href="resume/Riwas_Thapa_Java_Developer.pdf" class="contact-link" target="_blank" rel="noopener noreferrer">
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor"><path d="M19.3 8.936l-7.81-4.518c-.896-.518-2.67-.518-3.566 0l-7.81 4.518C0 9.407 0 10.498.114 11.588v4.824c0 1.089 0 2.18.114 2.65.168.6.708 1.416 1.417 1.809l7.81 4.519c.895.518 2.67.518 3.565 0l7.81-4.519c.709-.393 1.25-1.209 1.418-1.809.113-.47.113-1.56.113-2.65v-4.824c0-1.09-.114-2.18-.114-2.65-.167-.6-.708-1.416-1.416-1.809zm-9.3 10.564l-3.75-2.162v-4.324l3.75 2.163zm1.5-7.486l-3.75-2.163 3.75-2.162 3.75 2.162zm4.5 7.486v-4.324l3.75-2.162v4.324z"/></svg>
+          Software Resume
         </a>
       </div>
     </div>

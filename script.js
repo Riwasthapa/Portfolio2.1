@@ -5,6 +5,19 @@ const io = new IntersectionObserver(entries => {
 }, { threshold: 0.08 });
 fades.forEach(el => io.observe(el));
 
+/* ── PROJECT CAROUSEL ── */
+const projectsGrid = document.querySelector('.projects-grid');
+const mainProjectCard = projectsGrid?.querySelector('[data-main-project]');
+if (projectsGrid && mainProjectCard) {
+  const centerMainProject = () => {
+    const gridLeft = projectsGrid.getBoundingClientRect().left;
+    const cardLeft = mainProjectCard.getBoundingClientRect().left;
+    projectsGrid.scrollLeft += cardLeft - gridLeft - (projectsGrid.clientWidth - mainProjectCard.clientWidth) / 2;
+  };
+  centerMainProject();
+  window.addEventListener('resize', centerMainProject);
+}
+
 /* ── MOBILE NAV ── */
 document.getElementById('hamburger').addEventListener('click', () => {
   document.getElementById('mobile-menu').classList.add('open');
